@@ -1,0 +1,12 @@
+.Infobox{
+    text-align: center;
+}
+
+.cardContainer{
+    display: flex;
+    justify-content: center;
+}
+
+h1 {
+  color: rgb(7, 112, 153);
+}
